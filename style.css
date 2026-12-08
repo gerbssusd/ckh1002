@@ -1,0 +1,136 @@
+:root {
+  --ink: #1f2430;
+  --accent: #7a1f2b; /* oxblood */
+  --rule: #c9b98f;   /* parchment gold */
+}
+
+.slidev-layout {
+  color: var(--ink);
+}
+
+.slidev-layout h1,
+.slidev-layout h2 {
+  font-family: 'EB Garamond', serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.eyebrow {
+  font-family: 'Source Sans 3', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+/* Cover slide: darken the painting so the title reads cleanly */
+.slidev-layout.cover {
+  background-blend-mode: multiply;
+  background-color: rgba(10, 12, 20, 0.55) !important;
+}
+.slidev-layout.cover,
+.slidev-layout.cover h1 { color: #fff; }
+.slidev-layout.cover .eyebrow { color: var(--rule); }
+.subtitle {
+  font-family: 'EB Garamond', serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  opacity: 0.9;
+}
+
+.lede {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  max-width: 40rem;
+  margin: 1.25rem 0 0;
+  opacity: 0.85;
+}
+.text-center .lede { margin-left: auto; margin-right: auto; }
+
+blockquote {
+  border-left: 3px solid var(--rule) !important;
+  background: transparent !important;
+  font-family: 'EB Garamond', serif;
+  font-size: 1.35rem;
+  line-height: 1.5;
+  padding: 0.25rem 0 0.25rem 1.25rem !important;
+}
+blockquote p { opacity: 1 !important; }
+
+.cite {
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.card {
+  border-top: 2px solid var(--rule);
+  padding-top: 0.9rem;
+  font-family: 'EB Garamond', serif;
+  font-size: 1.4rem;
+  line-height: 1.35;
+}
+.card .num {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  font-family: 'EB Garamond', serif;
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+.compare .label {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+.compare .weak { opacity: 0.6; }
+.compare .weak s { text-decoration-color: var(--accent); }
+.compare .strong { border-left: 3px solid var(--accent); padding-left: 1rem; }
+
+.steps {
+  list-style: none;
+  counter-reset: step;
+  padding: 0 !important;
+  margin-top: 1.5rem;
+}
+.steps li {
+  counter-increment: step;
+  list-style: none !important;
+  margin-left: 0 !important;
+  position: relative;
+  padding-left: 2.75rem;
+  margin-bottom: 1rem !important;
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+.steps li::marker { content: ''; }
+.steps li::before {
+  content: counter(step, upper-roman);
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  font-family: 'EB Garamond', serif;
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.stem {
+  margin-top: 1.75rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--rule);
+  font-size: 1.1rem;
+}
