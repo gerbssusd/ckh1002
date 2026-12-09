@@ -1,5 +1,6 @@
 ---
 theme: seriph
+favicon: images/Maxfav.png
 title: The Social Contract
 info: |
   Authoring our classroom social contract (CKH).
